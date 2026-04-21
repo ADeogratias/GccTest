@@ -1,0 +1,142 @@
+Archive member included to satisfy reference by file (symbol)
+
+/home/deo/hobbykernel/i686-elf/lib/gcc/i686-elf/15.2.0/libgcc.a(_udivdi3.o)
+                              /home/deo/test/GccTest/build/stage2/c/stdio.o (__udivdi3)
+/home/deo/hobbykernel/i686-elf/lib/gcc/i686-elf/15.2.0/libgcc.a(_umoddi3.o)
+                              /home/deo/test/GccTest/build/stage2/c/stdio.o (__umoddi3)
+
+There are no discarded input sections
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /home/deo/test/GccTest/build/stage2/asm/entry.o
+LOAD /home/deo/test/GccTest/build/stage2/asm/x86.o
+LOAD /home/deo/test/GccTest/build/stage2/c/main.o
+LOAD /home/deo/test/GccTest/build/stage2/c/stdio.o
+LOAD /home/deo/hobbykernel/i686-elf/lib/gcc/i686-elf/15.2.0/libgcc.a
+                0x00000500                        phys = 0x500
+                0x00000500                        . = phys
+
+.entry          0x00000500       0xd9
+                0x00000500                        __entry_start = .
+ *(.entry)
+ .entry         0x00000500       0xd9 /home/deo/test/GccTest/build/stage2/asm/entry.o
+                0x00000500                entry
+
+.text           0x000005e0      0xb96
+                0x000005e0                        __code_start = .
+ *(.text*)
+ .text          0x000005e0        0xb /home/deo/test/GccTest/build/stage2/asm/x86.o
+                0x000005e0                x86_outb
+ .text          0x000005eb       0x28 /home/deo/test/GccTest/build/stage2/c/main.o
+                0x000005eb                _start
+ .text          0x00000613      0x907 /home/deo/test/GccTest/build/stage2/c/stdio.o
+                0x00000613                getchr
+                0x00000635                putchr
+                0x00000664                getcolor
+                0x00000689                putcolor
+                0x000006bb                setcursor
+                0x00000732                clrscr
+                0x000007b7                scrollback
+                0x00000893                putc
+                0x000009a2                puts
+                0x000009d1                printf_unsigned
+                0x00000a75                printf_signed
+                0x00000ad2                printf
+                0x00000e79                print_buffer
+ *fill*         0x00000f1a        0x6 
+ .text          0x00000f20      0x11a /home/deo/hobbykernel/i686-elf/lib/gcc/i686-elf/15.2.0/libgcc.a(_udivdi3.o)
+                0x00000f20                __udivdi3
+ *fill*         0x0000103a        0x6 
+ .text          0x00001040      0x136 /home/deo/hobbykernel/i686-elf/lib/gcc/i686-elf/15.2.0/libgcc.a(_umoddi3.o)
+                0x00001040                __umoddi3
+
+.data           0x00001178        0x4
+                0x00001178                        __data_start = .
+ *(.data)
+ .data          0x00001178        0x0 /home/deo/test/GccTest/build/stage2/c/main.o
+ .data          0x00001178        0x4 /home/deo/test/GccTest/build/stage2/c/stdio.o
+                0x00001178                g_ScreenBuffer
+ .data          0x0000117c        0x0 /home/deo/hobbykernel/i686-elf/lib/gcc/i686-elf/15.2.0/libgcc.a(_udivdi3.o)
+ .data          0x0000117c        0x0 /home/deo/hobbykernel/i686-elf/lib/gcc/i686-elf/15.2.0/libgcc.a(_umoddi3.o)
+
+.rodata         0x0000117c       0x33
+                0x0000117c                        __rodata_start = .
+ *(.rodata)
+ .rodata        0x0000117c       0x11 /home/deo/test/GccTest/build/stage2/c/main.o
+ *fill*         0x0000118d        0x3 
+ .rodata        0x00001190       0x1f /home/deo/test/GccTest/build/stage2/c/stdio.o
+                0x00001190                SCREEN_WIDTH
+                0x00001194                SCREEN_HEIGHT
+                0x00001198                DEFAULT_COLOR
+                0x0000119c                g_HexChars
+
+.eh_frame       0x000011b0       0xd8
+ .eh_frame      0x000011b0       0x64 /home/deo/hobbykernel/i686-elf/lib/gcc/i686-elf/15.2.0/libgcc.a(_udivdi3.o)
+ .eh_frame      0x00001214       0x74 /home/deo/hobbykernel/i686-elf/lib/gcc/i686-elf/15.2.0/libgcc.a(_umoddi3.o)
+
+.bss            0x00001288        0x8
+                0x00001288                        __bss_start = .
+ *(.bss)
+ .bss           0x00001288        0x0 /home/deo/test/GccTest/build/stage2/c/main.o
+ .bss           0x00001288        0x8 /home/deo/test/GccTest/build/stage2/c/stdio.o
+                0x00001288                g_ScreenX
+                0x0000128c                g_ScreenY
+ .bss           0x00001290        0x0 /home/deo/hobbykernel/i686-elf/lib/gcc/i686-elf/15.2.0/libgcc.a(_udivdi3.o)
+ .bss           0x00001290        0x0 /home/deo/hobbykernel/i686-elf/lib/gcc/i686-elf/15.2.0/libgcc.a(_umoddi3.o)
+                0x00001290                        __end = .
+OUTPUT(/home/deo/test/GccTest/build/stage2.bin binary)
+
+.comment        0x00000000       0x4c
+ .comment       0x00000000       0x13 /home/deo/test/GccTest/build/stage2/c/main.o
+ .comment       0x00000013       0x13 /home/deo/test/GccTest/build/stage2/c/stdio.o
+ .comment       0x00000026       0x13 /home/deo/hobbykernel/i686-elf/lib/gcc/i686-elf/15.2.0/libgcc.a(_udivdi3.o)
+ .comment       0x00000039       0x13 /home/deo/hobbykernel/i686-elf/lib/gcc/i686-elf/15.2.0/libgcc.a(_umoddi3.o)
+
+.debug_info     0x00000000      0x681
+ .debug_info    0x00000000      0x331 /home/deo/hobbykernel/i686-elf/lib/gcc/i686-elf/15.2.0/libgcc.a(_udivdi3.o)
+ .debug_info    0x00000331      0x350 /home/deo/hobbykernel/i686-elf/lib/gcc/i686-elf/15.2.0/libgcc.a(_umoddi3.o)
+
+.debug_abbrev   0x00000000      0x2ca
+ .debug_abbrev  0x00000000      0x15a /home/deo/hobbykernel/i686-elf/lib/gcc/i686-elf/15.2.0/libgcc.a(_udivdi3.o)
+ .debug_abbrev  0x0000015a      0x170 /home/deo/hobbykernel/i686-elf/lib/gcc/i686-elf/15.2.0/libgcc.a(_umoddi3.o)
+
+.debug_loclists
+                0x00000000      0x940
+ .debug_loclists
+                0x00000000      0x4de /home/deo/hobbykernel/i686-elf/lib/gcc/i686-elf/15.2.0/libgcc.a(_udivdi3.o)
+ .debug_loclists
+                0x000004de      0x462 /home/deo/hobbykernel/i686-elf/lib/gcc/i686-elf/15.2.0/libgcc.a(_umoddi3.o)
+
+.debug_aranges  0x00000000       0x40
+ .debug_aranges
+                0x00000000       0x20 /home/deo/hobbykernel/i686-elf/lib/gcc/i686-elf/15.2.0/libgcc.a(_udivdi3.o)
+ .debug_aranges
+                0x00000020       0x20 /home/deo/hobbykernel/i686-elf/lib/gcc/i686-elf/15.2.0/libgcc.a(_umoddi3.o)
+
+.debug_rnglists
+                0x00000000       0x49
+ .debug_rnglists
+                0x00000000       0x2a /home/deo/hobbykernel/i686-elf/lib/gcc/i686-elf/15.2.0/libgcc.a(_udivdi3.o)
+ .debug_rnglists
+                0x0000002a       0x1f /home/deo/hobbykernel/i686-elf/lib/gcc/i686-elf/15.2.0/libgcc.a(_umoddi3.o)
+
+.debug_line     0x00000000      0x34b
+ .debug_line    0x00000000      0x17b /home/deo/hobbykernel/i686-elf/lib/gcc/i686-elf/15.2.0/libgcc.a(_udivdi3.o)
+ .debug_line    0x0000017b      0x1d0 /home/deo/hobbykernel/i686-elf/lib/gcc/i686-elf/15.2.0/libgcc.a(_umoddi3.o)
+
+.debug_str      0x00000000      0x3fa
+ .debug_str     0x00000000      0x1fd /home/deo/hobbykernel/i686-elf/lib/gcc/i686-elf/15.2.0/libgcc.a(_udivdi3.o)
+ .debug_str     0x000001fd      0x1fd /home/deo/hobbykernel/i686-elf/lib/gcc/i686-elf/15.2.0/libgcc.a(_umoddi3.o)
+
+.debug_line_str
+                0x00000000      0x17c
+ .debug_line_str
+                0x00000000       0xbe /home/deo/hobbykernel/i686-elf/lib/gcc/i686-elf/15.2.0/libgcc.a(_udivdi3.o)
+ .debug_line_str
+                0x000000be       0xbe /home/deo/hobbykernel/i686-elf/lib/gcc/i686-elf/15.2.0/libgcc.a(_umoddi3.o)
