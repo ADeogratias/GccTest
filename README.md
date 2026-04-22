@@ -8,8 +8,8 @@ It builds a 1.44 MB FAT12 floppy image, boots it with QEMU, loads a second-stage
 Hello from GCC!
 ```
 
-```Git Clone
-Git clone this repository and follow the steps below
+```Git Clone this repository to test your environment
+git clone https://github.com/ADeogratias/GccTest.git
 ```
 
 ## Requirements
